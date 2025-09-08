@@ -1,0 +1,5 @@
+db.name=studiopersonaltraining
+db.user=root
+db.password=B4s1D1D4t1!
+db.host=localhost
+db.port=3306
